@@ -23,7 +23,7 @@ fn main() -> Result<(), String> {
 
     let mut prost_build = tonic_build::Config::new();
     // protobuf-maven-plugin download the protoc executable in the target directory
-    let protoc_dir_path = "../../dev/mvn-build-helper/auron-proto/target/protoc-plugins";
+    let protoc_dir_path = "../../auron-proto/target/protoc-plugins";
     let mut protoc_file: Option<PathBuf> = None;
     if let Ok(entries) = fs::read_dir(protoc_dir_path) {
         for entry in entries.filter_map(Result::ok) {

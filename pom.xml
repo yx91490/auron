@@ -40,8 +40,8 @@
     <module>auron-spark-extension</module>
     <module>${shimPkg}</module>
     <module>auron-hadoop-shim</module>
-    <module>dev/mvn-build-helper/auron-assembly</module>
-    <module>dev/mvn-build-helper/auron-proto</module>
+    <module>auron-assembly</module>
+    <module>auron-proto</module>
     <module>auron-spark-ui</module>
   </modules>
 

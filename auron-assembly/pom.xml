@@ -22,7 +22,7 @@
     <groupId>org.apache.auron</groupId>
     <artifactId>auron-parent_${scalaVersion}</artifactId>
     <version>${project.version}</version>
-    <relativePath>../../../pom.xml</relativePath>
+    <relativePath>../pom.xml</relativePath>
   </parent>
   <artifactId>auron-assembly</artifactId>
   <packaging>jar</packaging>

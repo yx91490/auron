@@ -22,7 +22,7 @@
     <groupId>org.apache.auron</groupId>
     <artifactId>auron-parent_${scalaVersion}</artifactId>
     <version>${project.version}</version>
-    <relativePath>../../../pom.xml</relativePath>
+    <relativePath>../pom.xml</relativePath>
   </parent>
 
   <artifactId>auron-proto</artifactId>
@@ -48,7 +48,7 @@
         <version>0.6.1</version>
         <extensions>true</extensions>
         <configuration>
-          <protoSourceRoot>../../../native-engine/auron-serde/auron-proto</protoSourceRoot>
+          <protoSourceRoot>../native-engine/auron-serde/proto</protoSourceRoot>
           <protocArtifact>com.google.protobuf:protoc:${protobufVersion}:exe:${os.detected.classifier}</protocArtifact>
           <checkStaleness>true</checkStaleness>
           <clearOutputDirectory>true</clearOutputDirectory>
