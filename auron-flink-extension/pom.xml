@@ -72,7 +72,7 @@
     </dependency>
     <dependency>
       <groupId>org.apache.auron</groupId>
-      <artifactId>proto</artifactId>
+      <artifactId>auron-proto</artifactId>
       <version>${project.version}</version>
     </dependency>
 
